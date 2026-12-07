@@ -1,0 +1,14 @@
+{
+  "name": "Gestion Commandes — Import Chine",
+  "short_name": "Commandes",
+  "description": "Gestion des commandes clients, avances, paiements fournisseurs et frais de livraison.",
+  "start_url": "./#/dashboard",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f7f6f4",
+  "theme_color": "#141413",
+  "lang": "fr",
+  "icons": [
+    { "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
